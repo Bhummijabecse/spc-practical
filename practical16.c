@@ -5,15 +5,22 @@ int main() {
 
     printf("Pattern A (Left-Aligned):\n");
     for (int i = 1; i <= rows; i++) {
-        for (int j = 1; j <= i; j++) printf("* ");
+        for (int j = 1; j <= i; j++) {
+            printf("* ");
+        }
         printf("\n");
     }
 
-    printf("\nPattern B (Centered Pyramid):\n");
+    printf("\nPattern B (Right-Aligned):\n");
     for (int i = 1; i <= rows; i++) {
-        for (int s = 1; s <= rows - i; s++) printf(" ");
-        for (int j = 1; j <= i; j++) printf("* ");
+        for (int s = 1; s <= rows - i; s++) {
+            printf("  ");
+        }
+        for (int j = 1; j <= i; j++) {
+            printf("* ");
+        }
         printf("\n");
     }
+
     return 0;
 }
